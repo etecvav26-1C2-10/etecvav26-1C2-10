@@ -4,9 +4,9 @@
 <h2>Integrantes</h2>
 
 
-- Gabriely Alvez
+- Gabriely Alves
 
-- Isa Cacondes dos Santos
+- Isa Caconde dos Santos
 
 - Kevin Silva Fernandes 
 

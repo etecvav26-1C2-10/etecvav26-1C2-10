@@ -1,3 +1,7 @@
+<img width="1067" height="600" alt="download" src="https://github.com/user-attachments/assets/bd58f07d-3aee-4236-93d9-c4465ab5ad73" />
+
+
+
 ## Grupo 10 de Desenvolvimento de Sistems - Etec Vasco Antônio Venchiarutti
 <p>repositario feito para organizar nossos porfolios do curso</p>
 
